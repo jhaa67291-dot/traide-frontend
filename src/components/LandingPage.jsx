@@ -161,8 +161,8 @@ export default function LandingPage({ onNavigateToLogin, sessionNotice }) {
                     <div className="w-9 h-9 rounded-xl bg-obsidian-900 border border-slate-800 flex items-center justify-center shrink-0 mt-0.5">
                       <Icon className="w-4 h-4 text-cyan-400" />
                     </div>
-                    <div>
-                      <div className="flex items-center gap-2 mb-1">
+                    <div className="min-w-0">
+                      <div className="flex flex-wrap items-center gap-1.5 mb-1">
                         <span className="text-sm font-semibold text-white group-hover:text-cyan-300 transition">
                           {p.title}
                         </span>
