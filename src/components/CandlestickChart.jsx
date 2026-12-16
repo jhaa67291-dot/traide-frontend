@@ -169,7 +169,7 @@ export default function CandlestickChart({
       </div>
 
       {/* SVG Interactive Chart */}
-      <div className="relative w-full h-[320px] select-none bg-[#090d14]">
+      <div className="relative w-full h-[230px] sm:h-[320px] select-none bg-[#090d14]">
         <svg
           viewBox={`0 0 ${width} ${height}`}
           preserveAspectRatio="none"

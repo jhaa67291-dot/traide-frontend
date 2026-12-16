@@ -432,7 +432,7 @@ export default function TraderTerminal({ token, user, tenant, quotesMap, lastDom
       {/* Main 3-Column Trading Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-3">
         {/* LEFT: Market Watch */}
-        <div className="lg:col-span-3 xl:col-span-3 flex flex-col bg-obsidian-900 border border-slate-800/80 rounded-xl overflow-hidden max-h-[760px]">
+        <div className="lg:col-span-3 xl:col-span-3 flex flex-col bg-obsidian-900 border border-slate-800/80 rounded-xl overflow-hidden max-h-[320px] lg:max-h-[760px]">
           <div className="p-3 border-b border-slate-800/80 bg-obsidian-850/70 space-y-2">
             <div className="flex items-center justify-between">
               <span className="text-xs font-semibold text-white tracking-wide uppercase">Market Watch</span>
@@ -529,7 +529,7 @@ export default function TraderTerminal({ token, user, tenant, quotesMap, lastDom
 
           {/* Bottom Workspace Tabs */}
           <div className="bg-obsidian-900 border border-slate-800/80 rounded-xl overflow-hidden flex flex-col min-h-[290px]">
-            <div className="flex flex-wrap items-center gap-1 px-3 py-2 border-b border-slate-800/80 bg-obsidian-850/70">
+            <div className="flex items-center gap-1 px-3 py-2 border-b border-slate-800/80 bg-obsidian-850/70 overflow-x-auto whitespace-nowrap">
               {[
                 ['POSITIONS', `Open Positions (${livePositions.length})`],
                 ['PENDING', `Pending Orders (${pendingOrders.length})`],
